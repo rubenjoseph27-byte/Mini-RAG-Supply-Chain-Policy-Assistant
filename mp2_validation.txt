@@ -1,0 +1,43 @@
+
+  Validating 2 questions from predefined_questions.jsonl…
+
+  ✓ q1_fc_fulfillment
+      Q: What is the fulfillment SLA for standard prepaid orders released before and at or after 14:00, and which event marks fulfillment completion?
+      Cited: 01_fc_fulfillment.txt
+      Expected: 01_fc_fulfillment.txt
+      Facts matched: 3/3
+      Latency: 3384ms
+
+  ✓ q2_last_mile_rto
+      Q: Under what conditions can a parcel be marked return-to-origin, and is another delivery attempt required if the customer explicitly refuses delivery?
+      Cited: 02_last_mile_delivery.txt, 04_returns_management.txt
+      Expected: 02_last_mile_delivery.txt
+      Facts matched: 4/4
+      Latency: 2226ms
+
+  Source-match: 2/2
+
+  Validating 3 questions from learner_questions.jsonl…
+
+  ✓ q3_inventory_reconciliation
+      Q: What is the minimum daily SKU-level inventory reconciliation target, and how should a missing SKU be handled in a complete versus an incomplete WMS snapshot?
+      Cited: 03_inventory_management.txt
+      Expected: 03_inventory_management.txt
+      Facts matched: 3/3
+      Latency: 2547ms
+
+  ✓ q4_returns_refund
+      Q: After a returned item reaches the warehouse, when must quality inspection be completed, what condition must be met for standard refund approval, and when must finance initiate the refund?
+      Cited: 04_returns_management.txt
+      Expected: 04_returns_management.txt
+      Facts matched: 3/3
+      Latency: 2454ms
+
+  ✓ q5_cross_border
+      Q: An air freight shipment arrives within 3 calendar days, but customs clearance remains pending 50 hours after a complete declaration. How should transport and customs performance be assessed, and what must the customs broker provide after escalation and by when?
+      Cited: 05_cross_border_logistics.txt
+      Expected: 05_cross_border_logistics.txt
+      Facts matched: 5/5
+      Latency: 2604ms
+
+  Source-match: 3/3

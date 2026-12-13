@@ -1,0 +1,22 @@
+Last Mile Delivery and RTO Policy
+
+## Scope and Delivery Clock
+This fictional Northstar Fashion policy governs domestic parcel delivery after the destination carrier accepts the shipment. The last-mile clock starts at the first valid destination carrier acceptance scan. The delivery deadline is calculated using the service level assigned to the destination area. The carrier must maintain status history for out-for-delivery, attempted, delivered and return-to-origin events. A shipment moving between hubs is not considered a customer delivery attempt.
+
+## Delivery Service Levels
+Standard metropolitan areas have a delivery target of 48 hours after carrier acceptance. Remote areas have a target of 72 hours. The service level is assigned using the approved area mapping at the time of shipment acceptance. An unmapped address is sent to the address-resolution queue rather than being silently assigned a metropolitan target. The on-time first-attempt KPI measures whether the first valid delivery attempt occurred by the applicable deadline, regardless of whether the customer accepted the parcel.
+
+## Delivery Attempt Requirements
+A valid attempt requires a carrier event showing the attempt timestamp, an attempt outcome and a reason when unsuccessful. A phone call alone does not qualify as a delivery attempt. For an unavailable customer or unanswered phone, a second delivery attempt may be scheduled. Standard shipments allow a maximum of 3 valid delivery attempts before return-to-origin (RTO). Each new attempt must be recorded separately; repeated updates to the same event are not additional attempts.
+
+## Failed Delivery and Address Correction
+When a delivery fails because the address is incomplete, the carrier requests corrected address details through the customer support team. The support team must contact the customer within 4 business hours of receiving the exception. The parcel remains at the destination delivery station while the correction is pending, for up to 24 hours. If the corrected address is received within this window, the carrier updates the destination details and schedules the next attempt. Unresolved cases are escalated to the last-mile supervisor.
+
+## Return-to-Origin Authorization
+A parcel may be marked RTO when all 3 valid attempts have failed, the customer explicitly refuses delivery, or the last-mile supervisor approves an unrecoverable address exception. A customer refusal does not require further attempts. Before authorising RTO, the carrier records the final reason and the last valid attempt timestamp. The RTO initiation scan is not proof of warehouse receipt. The return is closed only after the origin warehouse confirms receipt against the parcel identifier.
+
+## Incident Escalation and Evidence
+A shipment with no status update for 24 hours after an out-for-delivery event is treated as a tracking exception. The carrier coordinator requests an event history and a location confirmation. If the missing update is not resolved within 6 hours of escalation, the case is assigned to the last-mile manager. The coordinator must retain the original event timestamps and evidence of any corrections. A manual status correction must not overwrite the original delivery attempt history used for KPI calculations.
+
+## Weekly Performance Review
+The weekly last-mile report contains delivery volume, first-attempt timeliness, delivery success, RTO rate and open tracking exceptions. RTO rate is calculated as shipments initiated for RTO divided by accepted shipments in the same shipment cohort. Returns initiated by customers after successful delivery belong to the customer returns process, not the RTO category. The analytics owner reviews area-level results with the carrier coordinator and highlights significant changes in the weekly operations review.

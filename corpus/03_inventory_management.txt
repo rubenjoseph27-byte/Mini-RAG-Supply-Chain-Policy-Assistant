@@ -1,0 +1,22 @@
+Inventory Accuracy and Reconciliation Policy
+
+## Scope and Inventory Grain
+This fictional Northstar Fashion policy covers system-to-system inventory reconciliation for fulfillment centers. The reconciliation grain is warehouse, SKU and closing snapshot date. Expected inventory is calculated independently from inventory transactions and compared with the available physical-stock balance recorded in the WMS closing snapshot. Reserved and damaged quantities are included or excluded consistently on both sides according to the agreed stock definition. Different snapshots must not be compared across dates.
+
+## Expected Closing Stock Calculation
+Expected closing stock equals opening stock plus confirmed inbound receipts plus approved customer-return receipts, minus dispatched quantities, minus confirmed outbound transfers, plus or minus approved inventory adjustments. An order that is cancelled before dispatch does not reduce physical stock. Pending inbound purchase orders and unreceived returns are excluded. Transaction quantities are reconciled at SKU level using their effective movement timestamp, not the time when the reporting file arrived.
+
+## Reconciliation Target and KPI
+The minimum daily SKU-level reconciliation target is 98.5%. A SKU-warehouse combination is reconciled only when expected closing stock equals WMS closing stock exactly. The reconciliation rate is the number of reconciled combinations divided by the total number of combinations in the reconciliation scope, multiplied by 100. A one-unit variance is still a mismatch. The report also shows absolute unit variance so that a few high-volume mismatches are visible alongside the SKU-level percentage.
+
+## Snapshot and Missing SKU Rules
+The daily reconciliation uses the latest completed closing snapshot for each warehouse. If a SKU is absent from a confirmed complete snapshot but exists in the expected stock population, its WMS balance is treated as zero. This rule must not be used when the snapshot is incomplete or has failed its file completeness check. A missing snapshot is marked as unavailable rather than as zero inventory. The analytics owner verifies warehouse ID, snapshot timestamp and record count before calculating the KPI.
+
+## Duplicate Movement Investigation
+When a movement appears more than once, the analyst checks its unique transaction identifier, SKU and warehouse. Repeated reports of the same movement retain the latest valid record, while separate physical movements must remain separate. A matching purchase order number alone is not enough to prove duplication because partial receipts can occur against one purchase order. If duplicate return receipts are suspected, the analyst verifies the return item identifier and receipt evidence before excluding any quantity.
+
+## Variance Resolution and Approvals
+Variances are classified as timing mismatch, missing movement, duplicate movement, master-data mismatch or unexplained physical difference. The analyst assigns an owner and records the quantity impact. An unexplained variance of more than 20 units for a single SKU-warehouse combination requires a cycle count within 1 business day. Any stock adjustment resulting from that count requires approval from the inventory control manager before posting. Analysts must not alter WMS stock solely to improve the reconciliation percentage.
+
+## Daily Reporting and Audit Trail
+The inventory analyst publishes the completed reconciliation report by 11:00 local warehouse time on working days. The report includes expected stock, actual stock, variance, classification and investigation owner. Unresolved mismatches are carried into the following day's exception register with their original discovery date. The inventory control manager reviews repeat discrepancies weekly and signs off closure after supporting movement or count evidence is available.

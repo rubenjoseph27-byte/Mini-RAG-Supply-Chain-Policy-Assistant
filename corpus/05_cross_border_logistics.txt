@@ -1,0 +1,22 @@
+Cross-Border Logistics and Customs Policy
+
+## Scope and Shipment Release
+This fictional Northstar Fashion policy governs international replenishment and customer shipments moving from a source warehouse to a destination market. The cross-border shipment clock starts when the source logistics team confirms export handover and the shipment has the required commercial documents. Domestic fulfillment and last-mile delivery have separate clocks. The shipment reference must link the carton, outbound manifest and destination receiving record so that each stage can be traced.
+
+## Transport Modes and Transit Targets
+The standard airport-to-airport air freight target is 3 calendar days from export handover to destination arrival. Road freight on the approved regional lane has a target of 5 calendar days. The transport target excludes customs processing and destination warehouse handling. The cross-border coordinator checks the planned mode and route before applying a target. A change of transport mode must be documented and approved before the reporting team changes the applicable transit target.
+
+## Commercial Documents and Customs Clearance
+Each shipment must have a commercial invoice, packing list, transport document and any required origin or product certificates. The customs broker verifies the declared SKU descriptions, quantities, value and country of origin against the shipment records. The standard destination customs clearance target is 48 hours from submission of a complete declaration. A declaration missing required information is sent back for correction; the incomplete submission timestamp must remain recorded for investigation.
+
+## Customs Exception Escalation
+If customs clearance remains pending beyond 48 hours after a complete declaration, the cross-border coordinator opens a clearance breach case with the broker. The broker must provide a documented reason and a revised clearance estimate within 6 hours of escalation. Where the delay is caused by a missing certificate, the source compliance owner is responsible for providing the correction. The coordinator retains the declaration reference and broker response in the shipment incident register.
+
+## Destination Handover and Receiving
+After customs release, the destination logistics partner arranges delivery to the designated warehouse or destination carrier. Carton counts and seal condition are checked at handover. A discrepancy is photographed and recorded before the receiving team closes the manifest. For a customer parcel going directly to a destination carrier, the last-mile clock begins only at the carrier's first valid acceptance scan. A customs release event must not be used as a substitute for carrier acceptance.
+
+## Customer Communication and Delays
+The cross-border coordinator alerts customer support when a shipment delay is expected to affect the promised delivery date. The message must identify the shipment reference, the delayed stage and the latest confirmed status; it must not promise a revised delivery date without evidence. For a customer parcel that has already been accepted by the destination carrier, unsuccessful customer delivery attempts are handled under the last-mile policy. The two teams maintain separate incident owners but share the shipment reference.
+
+## Weekly Reporting and Audit
+The cross-border report shows export handover, destination arrival, complete declaration submission, customs release and destination handover timestamps. Transit and customs clearance are measured separately to distinguish transport delays from regulatory delays. The cross-border manager reviews open breach cases weekly and confirms closure only when supporting stage evidence is available. A shipment can meet the transport target while missing the customs clearance target; these outcomes must be reported independently.

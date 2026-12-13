@@ -1,0 +1,2 @@
+{"id":"q1_fc_fulfillment","question":"What is the fulfillment SLA for standard prepaid orders released before and at or after 14:00, and which event marks fulfillment completion?","expected_source":"01_fc_fulfillment.txt","expected_facts":["12 hours","18 hours","carrier handover scan"]}
+{"id":"q2_last_mile_rto","question":"Under what conditions can a parcel be marked return-to-origin, and is another delivery attempt required if the customer explicitly refuses delivery?","expected_source":"02_last_mile_delivery.txt","expected_facts":["3","refusal","supervisor","address"]}

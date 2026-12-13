@@ -1,0 +1,22 @@
+Customer Returns and Refund Policy
+
+## Scope and Return Eligibility
+This fictional Northstar Fashion policy covers customer-initiated returns after successful delivery. Customers may request a return within 14 calendar days of delivery for eligible merchandise. Items must be unused, with original tags attached where applicable. Final-sale products are excluded unless the item is defective or incorrectly supplied. The customer support team creates a return authorization and records the reason, order reference and expected SKU before arranging collection or drop-off.
+
+## Return Pickup and Receipt
+The carrier must record pickup confirmation against the authorized return identifier. Pickup is not equivalent to warehouse receipt, and the item is not added to available inventory while it is in transit. When the return reaches the warehouse, receiving staff scan the parcel and identify each item against the return authorization. The receipt timestamp is the first confirmed warehouse scan for the individual returned item. A parcel containing multiple items may have separate item-level outcomes.
+
+## Quality Inspection and Disposition
+Quality inspection must be completed within 24 hours of warehouse receipt. An item passes inspection when the SKU matches the authorization, required tags are present, and there is no evidence of wear, staining or unauthorized damage. A defective item reported by the customer is assessed against its authorized defect reason rather than rejected merely for being defective. Failed inspections are assigned a documented disposition: quarantine, supplier review or rejection. Photographs are required for a suspected wrong-item return.
+
+## Refund Approval and Processing
+A standard refund is approved only after the item passes quality inspection or an authorized exception is recorded. The finance team initiates approved refunds within 2 business days of approval, using the original payment method where supported. A cash-on-delivery refund follows the verified customer refund account procedure. A payment provider may take additional time to settle the amount. Refund initiation and refund settlement are different events and must be recorded independently.
+
+## Return Exceptions and Escalations
+When the parcel is received but the item is not matched to an authorized SKU, receiving staff place it in quarantine and notify the returns supervisor. The supervisor must resolve the mismatch or assign it to customer support within 1 business day. If a wrong-item claim is disputed, a second inspection is required by a quality lead who did not perform the first inspection. The original photos and scan history must be preserved. A refund must not be automatically issued while the dispute is open.
+
+## Inventory Re-entry and Stock Status
+A passed return becomes eligible for sellable stock only after the warehouse posts a confirmed restock movement. Items requiring repair, cleaning or supplier review remain in non-sellable stock until a separate approval is recorded. A refund does not itself create an inventory movement. The inventory reconciliation report uses the confirmed physical receipt and any subsequent approved stock-status movements according to its stock definition. Duplicate receipt messages must be investigated before being counted twice.
+
+## Weekly Returns Reporting
+The returns analytics report tracks received items, inspection turnaround, refund approval ageing, refund initiation ageing and quarantine volume. Quality inspection timeliness is measured from confirmed warehouse receipt to completion of inspection. Refund initiation timeliness is measured from refund approval to initiation, excluding provider settlement time. The returns supervisor reviews cases older than the applicable SLA and documents the root cause and corrective action in the weekly exception register.

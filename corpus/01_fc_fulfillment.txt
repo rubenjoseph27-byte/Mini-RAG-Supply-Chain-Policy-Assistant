@@ -1,0 +1,22 @@
+Fulfillment Center Operations Policy
+
+## Scope and Order Eligibility
+This policy applies to the fictional Northstar Fashion supply chain and is provided solely for the Mini-RAG learning project. The fulfillment center (FC) processes standard e-commerce orders from stock held in its own warehouse. Seller-fulfilled and cross-border orders follow their respective operating policies. An order becomes eligible for picking when payment or cash-on-delivery eligibility is confirmed, inventory is reserved, and the order is released to the warehouse management system (WMS).
+
+## Fulfillment SLA and Cut-off
+Standard prepaid orders released to the FC before 14:00 local warehouse time must be handed over to the carrier within 12 hours of release. Orders released at or after 14:00 must be handed over within 18 hours. Cash-on-delivery orders follow the same targets after eligibility confirmation. The fulfillment SLA ends at the first valid carrier handover scan, not at invoice creation or packing completion. A customer-requested future delivery date does not change the FC target unless the order is explicitly placed on hold.
+
+## Picking and Packing
+The picking supervisor releases work in waves based on the dispatch deadline. Each item must be scanned against the order's SKU and reserved quantity. A missing item is recorded as a short pick; the picker must not substitute a similar SKU without approval. Packing staff confirm item count, apply protective packaging, and print the shipping label. The packed parcel is moved to a carrier-specific staging lane. Parcels with unreadable labels must be relabelled before handover.
+
+## Dispatch and Handover Controls
+The dispatch supervisor reconciles each staged parcel against the carrier manifest. The manifest records the parcel ID, order ID, carrier and handover timestamp. A parcel that is packed but has no carrier scan remains pending dispatch. If the carrier has physically collected a parcel but the scan is missing, the supervisor requests scan confirmation and records the evidence. Duplicate scans do not reset the original handover timestamp or extend the fulfillment SLA.
+
+## Breach Prevention and Escalation
+The FC monitoring dashboard flags orders with fewer than 2 hours remaining before their fulfillment deadline. These orders are prioritised for picking, packing or dispatch according to their current status. If the deadline is missed, the shift supervisor records a breach reason within 30 minutes of detection and assigns an owner. The permitted reason groups are inventory shortage, warehouse capacity, packing exception, carrier delay and system incident. A late handover remains a breach even when its cause is outside the FC's direct control.
+
+## Cancellation and Exception Handling
+A cancellation requested before picking is released by the order management team and the reserved inventory is returned to available stock. After picking begins, the warehouse must confirm whether the item can be intercepted. Once carrier handover is confirmed, the parcel follows the last-mile return-to-origin process instead of a warehouse cancellation. Orders on a documented customer or fraud-review hold are excluded from the active fulfillment queue until released. The hold reason and timestamps must remain available for audit.
+
+## Performance Reporting
+The weekly FC report measures eligible orders, on-time handovers, pending dispatch volume and fulfillment breaches. On-time fulfillment percentage equals eligible orders handed over by their deadline divided by eligible orders with a deadline in the reporting period. Open overdue orders remain in the denominator. Cancelled orders that never became eligible are excluded. The FC analytics owner reviews exceptions with the shift supervisor and carrier coordinator before publishing the weekly report.
